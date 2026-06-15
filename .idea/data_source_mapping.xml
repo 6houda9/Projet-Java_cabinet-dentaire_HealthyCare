@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/54c59fe7-e5e6-4867-b8b9-f00d4c744eaa/console.sql" value="54c59fe7-e5e6-4867-b8b9-f00d4c744eaa" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/54c59fe7-e5e6-4867-b8b9-f00d4c744eaa/console_1.sql" value="54c59fe7-e5e6-4867-b8b9-f00d4c744eaa" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/54c59fe7-e5e6-4867-b8b9-f00d4c744eaa/console_2.sql" value="54c59fe7-e5e6-4867-b8b9-f00d4c744eaa" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/d3160175-68cc-47f4-9e0d-2591ca11a3fb/console.sql" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/d3160175-68cc-47f4-9e0d-2591ca11a3fb/console_1.sql" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$PROJECT_DIR$/src/main/java/ma/emsi/repository/impl/AdminRepoImpl.java" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$PROJECT_DIR$/src/main/java/ma/emsi/repository/impl/MedecinRepoImpl.java" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$PROJECT_DIR$/src/main/java/ma/emsi/repository/impl/RoleRepoImpl.java" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$PROJECT_DIR$/src/main/java/ma/emsi/repository/impl/SecretaireRepoImpl.java" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$PROJECT_DIR$/src/main/java/ma/emsi/repository/impl/StaffRepoImpl.java" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$PROJECT_DIR$/src/main/java/ma/emsi/repository/impl/UserRepoImpl.java" value="d3160175-68cc-47f4-9e0d-2591ca11a3fb" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/dataBase/schema.sql" value="54c59fe7-e5e6-4867-b8b9-f00d4c744eaa" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/dataBase/schemaAddingDeleteCascade.sql" value="54c59fe7-e5e6-4867-b8b9-f00d4c744eaa" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/dataBase/seed.sql" value="54c59fe7-e5e6-4867-b8b9-f00d4c744eaa" />
+  </component>
+</project>
